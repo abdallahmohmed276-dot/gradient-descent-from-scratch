@@ -21,7 +21,9 @@ import numpy as np
 RANDOM_STATE = 42
 np.random.seed(RANDOM_STATE)
 
-FIG_DIR = Path("figures")
+# save the figures next to this file, wherever it is run from, so they never end up in a
+# random folder when the script is started from another working directory
+FIG_DIR = Path(__file__).resolve().parent / "figures"
 FIG_DIR.mkdir(exist_ok=True)
 
 
